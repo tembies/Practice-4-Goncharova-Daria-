@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://btn350dcbvidj"]
+
+[ext_resource type="Script" uid="uid://da00xpjxghxr8" path="res://scripts/objects/Book.cs" id="1_a87uv"]
+[ext_resource type="PackedScene" uid="uid://cimw81845jwic" path="res://resources/book/medieval_open_book_2.glb" id="1_pu0g8"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_ruw3y"]
+radius = 1.2796255
+
+[node name="Book" type="StaticBody3D" unique_id=646005503 node_paths=PackedStringArray("canvasLayer")]
+script = ExtResource("1_a87uv")
+canvasLayer = NodePath("CanvasLayer")
+metadata/_custom_type_script = "uid://da00xpjxghxr8"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1056037301]
+shape = SubResource("SphereShape3D_ruw3y")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1637686766 instance=ExtResource("1_pu0g8")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=24010107]
+layer = 2
+visible = false
+
+[node name="TextureRect" type="ColorRect" parent="CanvasLayer" unique_id=1947815985]
+offset_right = 1156.0
+offset_bottom = 645.0
+color = Color(0, 0, 0, 0.61960787)
+
+[node name="TextureRect2" type="ColorRect" parent="CanvasLayer" unique_id=934855076]
+offset_left = 339.0
+offset_top = 40.0
+offset_right = 776.0
+offset_bottom = 601.0
+color = Color(0.85789573, 0.85443175, 0.7542143, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=1234736665]
+anchors_preset = -1
+anchor_left = 0.48400003
+anchor_top = 0.5
+anchor_right = 0.48400003
+anchor_bottom = 0.5
+offset_left = -196.56805
+offset_top = -259.0
+offset_right = 195.43195
+offset_bottom = 251.0
+theme_override_colors/default_color = Color(0.9999998, 0.22133338, 0.57732075, 1)
+theme_override_font_sizes/normal_font_size = 24

@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://3py41yo5r2kj"]
+
+[ext_resource type="PackedScene" uid="uid://dwm6ryffsljb8" path="res://resources/note/Note.glb" id="1_ku001"]
+[ext_resource type="Script" uid="uid://bhuopydkglwot" path="res://scripts/objects/Note.cs" id="1_tqwf5"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_4kxuq"]
+
+[node name="Note" type="StaticBody3D" unique_id=1515192986 node_paths=PackedStringArray("canvasLayer")]
+script = ExtResource("1_tqwf5")
+Text = "to find a SECRET (!?!?!) break ONE of the tables, nyaaaa!!!!! ^w^"
+canvasLayer = NodePath("CanvasLayer")
+metadata/_custom_type_script = "uid://bhuopydkglwot"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=2067897679]
+shape = SubResource("SphereShape3D_4kxuq")
+
+[node name="Sketchfab_Scene" parent="." unique_id=1499055171 instance=ExtResource("1_ku001")]
+transform = Transform3D(3.1908446e-16, 7.2998017e-09, -0.167, 0.167, -7.2998017e-09, 0, -7.2998017e-09, -0.167, -7.2998017e-09, 0, 0, 0)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=327720270]
+layer = 2
+visible = false
+
+[node name="TextureRect" type="ColorRect" parent="CanvasLayer" unique_id=403838906]
+offset_right = 1156.0
+offset_bottom = 645.0
+color = Color(0, 0, 0, 0.61960787)
+
+[node name="TextureRect2" type="ColorRect" parent="CanvasLayer" unique_id=147521693]
+offset_left = 339.0
+offset_top = 40.0
+offset_right = 776.0
+offset_bottom = 601.0
+color = Color(0.85789573, 0.85443175, 0.7542143, 1)
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CanvasLayer" unique_id=1445475657]
+anchors_preset = -1
+anchor_left = 0.48400003
+anchor_top = 0.5
+anchor_right = 0.48400003
+anchor_bottom = 0.5
+offset_left = -196.56805
+offset_top = -259.0
+offset_right = 195.43195
+offset_bottom = 251.0
+theme_override_colors/default_color = Color(0.9999998, 0.22133338, 0.57732075, 1)
+theme_override_font_sizes/normal_font_size = 24

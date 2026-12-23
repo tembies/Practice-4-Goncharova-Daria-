@@ -1,0 +1,107 @@
+[gd_scene format=3 uid="uid://cwieblvhhgyc3"]
+
+[ext_resource type="PackedScene" uid="uid://xm3tde032do5" path="res://scenes/player.tscn" id="1_1kc1q"]
+[ext_resource type="PackedScene" uid="uid://dcsq5meq6fplu" path="res://resources/apartment_baked/apartment__baked.glb" id="1_ulcgi"]
+[ext_resource type="PackedScene" uid="uid://bk2ogo5xb7kla" path="res://scenes/Door.tscn" id="3_4msxo"]
+[ext_resource type="PackedScene" uid="uid://j6rjbh68rupx" path="res://scenes/Furniture.tscn" id="4_5fb3c"]
+[ext_resource type="PackedScene" uid="uid://3py41yo5r2kj" path="res://scenes/Note.tscn" id="5_gjmho"]
+[ext_resource type="PackedScene" uid="uid://btn350dcbvidj" path="res://scenes/Book.tscn" id="6_t7and"]
+
+[node name="Node3D" type="Node3D" unique_id=743209400]
+
+[node name="CharacterBody3D" parent="." unique_id=4254125 instance=ExtResource("1_1kc1q")]
+MouseSensitivity = 0.006
+
+[node name="Apartment" type="Node3D" parent="." unique_id=231299832]
+
+[node name="Sketchfab_Scene" parent="Apartment" unique_id=1365537174 instance=ExtResource("1_ulcgi")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.708, -0.146, -1.626)
+
+[node name="Sketchfab_Scene2" parent="Apartment" unique_id=991430406 instance=ExtResource("1_ulcgi")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 7.1960726, -0.14601803, 8.514925)
+
+[node name="Door" parent="Apartment" unique_id=1234180736 instance=ExtResource("3_4msxo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.467635, -0.1448721, 3.439405)
+
+[node name="other Door" parent="Apartment" unique_id=1925159137 instance=ExtResource("3_4msxo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 7.620546, -0.13929346, 5.0956354)
+
+[node name="cooler Door" parent="Apartment" unique_id=1035501430 instance=ExtResource("3_4msxo")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1.0202302, 0, 1, 0, -4.371139e-08, 5.299616, -0.08362535, 1.8285012)
+
+[node name="Table (Chair)" parent="." unique_id=2125033486 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-2.1855694e-08, 0, -0.5, 0, 0.5, 0, 0.5, 0, -2.1855694e-08, 1.6071068, -0.10564393, 1.2771505)
+
+[node name="other table" parent="." unique_id=1382634390 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.5, 0, 4.371139e-08, 0, 0.5, 0, -4.371139e-08, 0, -0.5, 1.1673135, -0.10564393, 2.828989)
+
+[node name="other other table 2 (the sequel)" parent="." unique_id=1089934972 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.5, 0, 4.371139e-08, 0, 0.5, 0, -4.371139e-08, 0, -0.5, -2.470214, -0.10564393, 2.828989)
+
+[node name="other other table" parent="." unique_id=1575918316 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.5, 0, 4.371139e-08, 0, 0.5, 0, -4.371139e-08, 0, -0.5, 0.37628698, 0.85415477, 2.828989)
+
+[node name="Nya Kawaii Sugoi Table-Chair-chan" parent="." unique_id=490017498 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.5, -4.371139e-08, -4.371139e-08, -4.371139e-08, -0.5, 0, -4.371139e-08, 3.821371e-15, -0.5, -1.457209, 1.823447, 2.828989)
+
+[node name="Tabluffy, King of the Tables (chairs)" parent="." unique_id=2051338545 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.5, 0, 4.371139e-08, 0, 0.5, 0, -4.371139e-08, 0, -0.5, -0.60446185, 1.7913659, 2.828989)
+
+[node name="Note (normal)" parent="." unique_id=1272873361 instance=ExtResource("5_gjmho")]
+transform = Transform3D(-0.115201354, 0.99334216, 4.64825e-10, -0.00393549, -0.00045641372, 0.99999213, 0.99333435, 0.115200445, 0.003961865, -3.2363045, 0.9897369, 1.3294497)
+Text = "to find a SECRET (which is totally real and exists) break ONE of the tables, nyaaaa!!!!! ^w^"
+
+[node name="other Book" parent="." unique_id=646005503 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.4, 0, 0, 0, -1.7484556e-08, 0.4, 0, -0.4, -1.7484556e-08, 4.6003695, 0.8667518, -0.1815089)
+Text = "once upon a time there was a bird. then the bird died. everyone lived sadly ever after."
+
+[node name="Book" parent="." unique_id=509564325 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.3422037, -0.20711485, -9.053279e-09, -1.7336547e-15, -1.7484552e-08, 0.39999998, -0.20711482, -0.34220377, -1.4958202e-08, 1.7548556, 0.85463166, -0.16599035)
+Text = "67 (funny)"
+
+[node name="other other Book" parent="." unique_id=1524702201 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.4, 0, 0, 0, -1.7484556e-08, 0.4, 0, -0.4, -1.7484556e-08, 9.299431, 0.76937795, -1.4310321)
+Text = "this book was taken away from its family (who are over at the sink), which is quite sad :("
+
+[node name="Книга" parent="." unique_id=2120185929 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.2627503, 0.30159956, 1.3183338e-08, 2.5681647e-16, -1.7484554e-08, 0.4, 0.30159956, -0.2627503, -1.1485181e-08, 10.268393, 0.76937795, -0.97408617)
+Text = "с новым годом с новым счастьем"
+
+[node name="BOOk" parent="." unique_id=278778440 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.00029735267, 0.39999992, 1.7484552e-08, 1.190293e-15, -1.7484554e-08, 0.40000007, 0.39999992, -0.00029735267, -1.2999379e-11, 10.6073675, 0.76937795, 0.045728326)
+Text = "sorry for the jumpscare"
+
+[node name="weird book" parent="." unique_id=1912905347 instance=ExtResource("6_t7and")]
+transform = Transform3D(-0.2697459, 0.29535946, 1.291057e-08, 1.8318354e-15, -1.7484552e-08, 0.4, 0.29535946, 0.2697459, 1.1790965e-08, 10.237546, 0.76937795, 1.0734035)
+Text = "* weird route jingle *"
+
+[node name="upside-down book" parent="." unique_id=65103025 instance=ExtResource("6_t7and")]
+transform = Transform3D(-0.39952248, 0.019539936, -8.541176e-10, 0, -1.7484556e-08, -0.39999998, -0.019539936, -0.39952248, 1.746368e-08, 9.366933, 0.76937795, 1.5062158)
+Text = "how are you reading this? the book is upside-down!!"
+
+[node name="right Book" parent="." unique_id=1098800861 instance=ExtResource("6_t7and")]
+transform = Transform3D(-0.31668296, -0.2443602, -1.0681322e-08, 1.7632199e-15, -1.7484547e-08, 0.39999995, -0.2443602, 0.31668296, 1.384265e-08, 8.3302555, 0.76937795, 1.0698012)
+Text = "Cats Are Very Cute"
+
+[node name="left book" parent="." unique_id=65839806 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.31187806, -0.25046366, -1.0948112e-08, 1.7632197e-15, -1.7484545e-08, 0.3999999, -0.25046366, -0.31187806, -1.363262e-08, 8.29715, 0.76937795, -1.1202196)
+Text = "Whatever you do, at the crossroads, don't turn left. Don't be fooled. It's listening. You can't outsmart it. It's listening tom e It's watching me it isn't from this world. At the crossraods don't durn leftAt the crossroads DONT turn leftAt the crossroads don't turn leftATt the crossroadsa dont durn left  23-2 29 2, 24 29 10-2 10-3 4, 19 30-4 15, 6 10-2 10-3 10-2"
+
+[node name="the left chair" parent="." unique_id=2003048343 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.35249183, 0, 0.22836265, 0, 0.42, 0, -0.22836265, 0, 0.35249183, 8.438187, -0.114685506, -1.1948912)
+
+[node name="Table" parent="." unique_id=1464915594 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.3660069, 0, -0.20600712, 0, 0.42, 0, 0.20600712, 0, 0.3660069, 9.8436165, -0.114685506, -1.1948912)
+
+[node name="Furniture3" parent="." unique_id=44945802 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.112615, 0, -0.40462068, 0, 0.41999996, 0, 0.40462068, 0, -0.112615, 10.441764, -0.114685506, 0.46355975)
+
+[node name="upside-down chair" parent="." unique_id=2146352417 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(0.41998404, -3.671617e-08, -0.0036651879, -3.671757e-08, -0.42000002, 0, -0.0036651879, 3.2042088e-10, -0.41998404, 9.419227, 0.7990334, 1.5380659)
+
+[node name="right chair (table)" parent="." unique_id=801080334 instance=ExtResource("4_5fb3c")]
+transform = Transform3D(-0.11634113, 0, 0.40356517, 0, 0.42, 0, -0.40356517, 0, -0.11634113, 8.298122, -0.114685506, 1.3966548)
+
+[node name="секретная книга" parent="." unique_id=1000752826 instance=ExtResource("6_t7and")]
+transform = Transform3D(0.054110065, -0.12395087, -0.14733729, 0.11394817, 0.1439811, -0.07927957, 0.15520278, -0.062494956, 0.109574005, 11.257511, 1.2817786, 6.169841)
+Text = "я пишу это в 6:08. мне вставать через 6 часов. надеюсь, я как-нибдуь не попаду на ППА по проге *эмодзи молитвы* ТwТ"
